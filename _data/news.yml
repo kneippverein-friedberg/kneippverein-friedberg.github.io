@@ -3,8 +3,7 @@
   image: /assets/images/news/programm_2027_1_bild.png
   image_copyright: " "
   text: 'Liebe Mitglieder des Kneipp-Vereins Friedberg,<br> Ein neues Jahr und ein gesundes, neues Semester liegen vor uns. Wir freuen uns, Ihnen unser erstes Programm für das Jahr 2027 vorstellen zu können.'
- 
-- text: "Zum Download"
+  link_text: "Zum Download"
   url: /assets/documents/programm_2027_1.pdf
 
 
