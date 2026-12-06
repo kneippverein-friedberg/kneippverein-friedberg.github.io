@@ -3,13 +3,13 @@
     - name: "Beckenboden-Gesundheitstraining"
       comment: 
       slot: "14:15&ndash;15:15<br>15:30&ndash;16:30"
-      duration: "12 x 60 min"
-      start: "21.09.2026"
+      duration: "10 x 60 min"
+      start: "11.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "44,40"
-        guest: "56,40"
+        member: "37,00"
+        guest: "47,00"
       trainers:
         - name: "Elisabeth Walter"
           contact: "0821 781885"
@@ -17,13 +17,13 @@
     - name: "Bodystyling - Wand-Workout"
       comment: 
       slot: "16:45&ndash;17:45"
-      duration: "12 x 60 min"
-      start: "21.09.2026"
+      duration: "10 x 60 min"
+      start: "11.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "44,40"
-        guest: "56,40"
+        member: "37,00"
+        guest: "47,00"
       trainers:
         - name: "Elisabeth Walter"
           contact: "0821 781885"
@@ -31,13 +31,13 @@
     - name: "Pilates"
       comment: 
       slot: "18:00&ndash;19:00"
-      duration: "12 x 60 min"
-      start: "21.09.2026"
+      duration: "10 x 60 min"
+      start: "11.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "54,00"
-        guest: "72,00"
+        member: "45,00"
+        guest: "60,00"
       trainers:
         - name: "Elisabeth Walter"
           contact: "0821 781885"
@@ -45,13 +45,13 @@
     - name: "Faszien-Yoga"
       comment: 
       slot: "19:15&ndash;20:30"
-      duration: "12 x 75 min"
-      start: "21.09.2026"
+      duration: "9 x 75 min"
+      start: "11.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "68,40"
-        guest: "90,00"
+        member: "51,30"
+        guest: "67,50"
       trainers:
         - name: "Christa Kiss"
           contact: "0821 70708"
@@ -59,13 +59,13 @@
     - name: "Aquafitness - Power & Fun"
       comment: 
       slot: "20:00&ndash;20:45"
-      duration: "12 x 45 min"
-      start: "21.09.2026"
+      duration: "10 x 45 min"
+      start: "11.01.2027"
       place: "Realschulbad"
       place_short: "RB"
       price:
-        member: "44,40"
-        guest: "56,40"
+        member: "37,00"
+        guest: "47,00"
       trainers:
         - name: "Claudia Schmid"
           contact: "01590 5359840"
@@ -77,13 +77,13 @@
     - name: "Wirbelsäulengymnastik"
       comment: 
       slot: "11:00&ndash;12:00"
-      duration: "12 x 60 min"
-      start: "15.09.2026"
+      duration: "9 x 60 min"
+      start: "12.01.2027"
       place: "Gymnastikhalle (GH) über Stadtbad"
       place_short: "GH"
       price:
-        member: "44,40"
-        guest: "56,40"
+        member: "33,30"
+        guest: "42,30"
       trainers:
         - name: "Anni Seiler"
           contact: "0821 605679"
@@ -91,13 +91,13 @@
     - name: "Wirbelsäulengymnastik"
       comment: 
       slot: "17:15&ndash;18:15"
-      duration: "13 x 60 min"
-      start: "15.09.2026"
+      duration: "8 x 60 min"
+      start: "12.01.2027"
       place: "GH über Stadtbad"
       place_short: "GH"
       price:
-        member: "48,10"
-        guest: "61,10"
+        member: "29,60"
+        guest: "37,60"
       trainers:
         - name: "Frank Schneider"
           contact: "0821 50897623"
@@ -105,13 +105,13 @@
     - name: "Osteoporose-Gymnastik"
       comment: 
       slot: "17:00&ndash;18:00"
-      duration: "10 x 60 min"
-      start: "22.09.2026"
+      duration: "9 x 60 min"
+      start: "12.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "37,00"
-        guest: "47,00"
+        member: "33,30"
+        guest: "42,30"
       trainers:
         - name: "Susanne Thieme"
           contact: "0821 2195356"
@@ -119,13 +119,13 @@
     - name: "Yoga - Ganz entspannt"
       comment: 
       slot: "18:15&ndash;19:30"
-      duration: "10 x 75 min"
-      start: "22.09.2026"
+      duration: "9 x 75 min"
+      start: "12.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "57,00"
-        guest: "75,00"
+        member: "51,30"
+        guest: "67,50"
       trainers:
         - name: "Susanne Thieme"
           contact: "0821 2195356"
@@ -133,13 +133,13 @@
     - name: "Männer - Fit von Kopf bis Fuß"
       comment: 
       slot: "18:30&ndash;19:30"
-      duration: "12 x 60 min"
-      start: "15.09.2026"
+      duration: "8 x 60 min"
+      start: "12.01.2027"
       place: "GH über Stadtbad"
       place_short: "GH"
       price:
-        member: "44,40"
-        guest: "56,40"
+        member: "29,60"
+        guest: "37,60"
       trainers:
         - name: "Frank Schneider"
           contact: "0821 50897623"
@@ -147,13 +147,13 @@
     - name: "Aquafitness - Power & Fun"
       comment: 
       slot: "20:00&ndash;20:45"
-      duration: "12 x 45 min"
-      start: "22.09.2026"
+      duration: "10 x 45 min"
+      start: "12.01.2027"
       place: "Realschulbad"
       place_short: "RB"
       price:
-        member: "44,40"
-        guest: "56,40"
+        member: "37,00"
+        guest: "47,00"
       trainers:
         - name: "Claudia Schmid"
           contact: "01590 5359840"
@@ -165,13 +165,13 @@
     - name: "Fit auf dem Stuhl"
       comment: 
       slot: "09:00&ndash;09:45"
-      duration: "12 x 45 min"
-      start: "23.09.2026"
+      duration: "9 x 45 min"
+      start: "13.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "33,60"
-        guest: "43,20"
+        member: "25,20"
+        guest: "32,40"
       trainers:
         - name: "Christa Kiss"
           contact: "0821 707078"
@@ -180,13 +180,13 @@
     - name: "Qigong"
       comment: 
       slot: "09:50&ndash;10:50<br>11:00&ndash;12:00"
-      duration: "12 x 60 min"
-      start: "23.09.2026"
+      duration: "9 x 60 min"
+      start: "13.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "54,00"
-        guest: "72,00"
+        member: "40,50"
+        guest: "54,00"
       trainers:
         - name: "Christa Kiss"
           contact: "0821 707078"
@@ -194,13 +194,13 @@
     - name: "Aquafitness"
       comment: Gebühr inkl. Eintritt für 1,5 h
       slot: "10:30&ndash;11:15<br>11:30&ndash;12:15"
-      duration: "12 x 45 min"
-      start: "15.09.2026"
+      duration: "8 x 45 min"
+      start: "13.01.2027"
       place: "Stadtbad"
       place_short: "SB"
       price:
-        member: "85,20"
-        guest: "97,20"
+        member: "60,40"
+        guest: "68,40"
       trainers:
         - name: "Uschi Seyler"
           contact: "0821 6080177"
@@ -208,13 +208,13 @@
     - name: "Hatha-Yoga"
       comment: 
       slot: "17:30&ndash;18:45"
-      duration: "12 x 75 min"
-      start: "16.09.2026"
+      duration: "9 x 75 min"
+      start: "13.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "68,40"
-        guest: "90,00"
+        member: "51,30"
+        guest: "67,50"
       trainers:
         - name: "Doris Seidl"
           contact: "0821 602337"
@@ -222,13 +222,13 @@
     - name: "Pilates für Einsteiger"
       comment: 
       slot: "19:00&ndash;20:00"
-      duration: "12 x 60 min"
-      start: "16.09.2026"
+      duration: "8 x 60 min"
+      start: "13.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "54,00"
-        guest: "72,00"
+        member: "36,00"
+        guest: "48,00"
       trainers:
         - name: "Alexandra von Bartschikowski"
           contact: "0176 96446744"
@@ -240,13 +240,13 @@
     - name: "Hatha-Yoga"
       comment: 
       slot: "09:00&ndash;10:15<br>10:30&ndash;11:45"
-      duration: "11 x 75 min"
-      start: "24.09.2026"
+      duration: "9 x 75 min"
+      start: "14.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "62,70"
-        guest: "82,50"
+        member: "51,30"
+        guest: "67,50"
       trainers:
         - name: "Susanne Thieme"
           contact: "0821 2195356"
@@ -254,13 +254,13 @@
     - name: "Rückenfitness - Wirbelsäulengymnastik"
       comment: 
       slot: "09:15&ndash;10:15"
-      duration: "12 x 60 min"
-      start: "17.09.2026"
+      duration: "9 x 60 min"
+      start: "14.01.2027"
       place: "GH über Stadtbad"
       place_short: "GH"
       price:
-        member: "44,40"
-        guest: "56,40"
+        member: "33,30"
+        guest: "42,30"
       trainers:
         - name: "Elisabeth Walter"
           contact: "0821 781885"
@@ -268,13 +268,13 @@
     - name: "Aquafitness"
       comment: "Gebühr inkl. Eintritt für 1,5h<br><b>Tiefwasser nur ab 11:30</b>"
       slot: "09:30&ndash;10:15<br>10:30&ndash;11:15<br>11:30&ndash;12:15"
-      duration: "12 x 45 min"
-      start: "17.09.2026"
+      duration: "8 x 45 min"
+      start: "14.01.2027"
       place: "Stadtbad"
       place_short: "SB"
       price:
-        member: "85,20"
-        guest: "97,20"
+        member: "60,40"
+        guest: "68,40"
       trainers:
         - name: "Uschi Seyler"
           contact: "0821 6080177"
@@ -282,13 +282,13 @@
     - name: "Aquafitness"
       comment: 
       slot: "20:00&ndash;20:45"
-      duration: "12 x 45 min"
-      start: "17.09.2026"
+      duration: "9 x 45 min"
+      start: "14.01.2027"
       place: "Realschulbad"
       place_short: "RB"
       price:
-        member: "44,40"
-        guest: "56,40"
+        member: "33,30"
+        guest: "42,30"
       trainers:
         - name: "Angelika Woller"
           contact: "0177 3429683"
@@ -296,13 +296,13 @@
     - name: "Qigong"
       comment: 
       slot: "17:00&ndash;18:00"
-      duration: "11 x 60 min"
-      start: "24.09.2026"
+      duration: "9 x 60 min"
+      start: "14.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "49,50"
-        guest: "66,00"
+        member: "40,50"
+        guest: "54,00"
       trainers:
         - name: "Christa Kiss"
           contact: "0821 707078"
@@ -310,13 +310,13 @@
     - name: "Faszien-Yoga"
       comment: 
       slot: "18:15&ndash;19:30"
-      duration: "11 x 75 min"
-      start: "24.09.2026"
+      duration: "9 x 75 min"
+      start: "14.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "62,70"
-        guest: "82,50"
+        member: "51,30"
+        guest: "67,50"
       trainers:
         - name: "Christa Kiss"
           contact: "0821 70708"
@@ -324,38 +324,38 @@
     - name: "Pilates für Fortgeschrittene"
       comment: 
       slot: "19:45&ndash;20:45"
-      duration: "12 x 60 min"
-      start: "17.09.2026"
+      duration: "8 x 60 min"
+      start: "14.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "54,00"
-        guest: "72,00"
+        member: "36,00"
+        guest: "48,00"
       trainers:
         - name: "Alexandra von Bartschikowski"
           contact: "0176 96446744"
           
 - day: "Freitag"
   courses:
-    - name: 'Hals-Nacken-Schulter'
+    - name: 'Klangschalenmeditation'
       comment: 
-      slot: "18:00&ndash;19:30"
-      duration: "3 x 90 min"
-      start: "02.10.2026, 09.10.2026, 16.10.2026"
+      slot: "18:00&ndash;19:15"
+      duration: "1 x 75 min"
+      start: "05.03.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
-        member: "27,00"
-        guest: "36,00"
+        member: "15,00"
+        guest: "17,00"
       trainers:
-        - name: "Uschi Seyler"
-          contact: "0821 6080177"
+        - name: "Barbara Braun"
+          contact: "anmeldung-kneipp@binebraun.de"
 
     - name: "Bunte-Gute-Laune-Stunde"
       comment: 
       slot: "17:15&ndash;18:15"
       duration: "3 x 60 min"
-      start: "27.11.2026, 04.12.2026, 11.12.2026"
+      start: "12.02.2027, 19.02.2027, 26.02.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
@@ -365,16 +365,16 @@
         - name: "Claudia Schmid"
           contact: "0821 6070789"
 
-    - name: "Vortrag: Kleine Wehwechen selbst behandeln"
+    - name: "Vortrag: Sonne im Gemüt"
       comment: 
       slot: "18:00&ndash;19:30"
       duration: ""
-      start: "23.10.2026"
+      start: "29.01.2027"
       place: "KneippTreff"
       place_short: "K"
       price:
         member: "5,00"
-        guest: "7,00"
+        guest: "5,00"
       trainers:
-        - name: "Karin Scherer"
-          contact: "0821 7290077"
+        - name: "Dr. Proeller"
+          contact: "keine Anmeldung erforderlich"
